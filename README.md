@@ -155,7 +155,7 @@ sudo umount /mnt/smalldisk && sudo rmdir /mnt/smalldisk
 | Measurement | Result |
 |---|---|
 | Scripted routine (`run_all.sh`), median of 5 runs | 4.1 s (first run 8.2 s with a cold disk cache) |
-| Same routine done manually, typed by hand | **REPLACE: your own stopwatch time, see docs/measurements.md** |
+| Same routine done manually, typed by hand | 6m 1s |
 
 The scripted figure measures the routine's runtime. It does not remove the need to read reports and act on alerts.
 
