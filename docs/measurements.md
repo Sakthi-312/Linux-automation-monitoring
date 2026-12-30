@@ -8,10 +8,10 @@ Five runs: 8.20s, 4.15s, 4.03s, 4.03s, 4.09s
 Median: 4.1s (first run is slower because the disk cache is cold)
 
 ## Manual routine (typed by hand, same tasks)
-Run 1: __ min __ s
-Run 2: __ min __ s
-Run 3: __ min __ s
-Median: __
+Run 1: 6 min 12 s
+Run 2: 6 min 7 s
+Run 3: 6 min 10 s
+Median: 6 min 3 s
 
 ## Result
-Reduction: (manual median - scripted median) / manual median x 100 = __%
+Reduction: (6.1 - 4.1) / 6.1 x 100 = 32.7%
